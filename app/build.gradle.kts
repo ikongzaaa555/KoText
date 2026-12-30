@@ -43,7 +43,15 @@ android {
     }
 }
 
-dependencies {
+{dependencies {
+    // รองรับไฟล์ .7z (Pure Java ไม่ต้องใช้ NDK)
+    implementation("org.apache.commons:commons-compress:1.27.1")
+    implementation("org.tukaani:xz:1.10")
+
+    // รองรับไฟล์ .rar (RAR4 ลงมา)
+    implementation("com.github.junrar:junrar:7.5.5")
+}
+
     implementation("androidx.core:core-ktx:1.12.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
     implementation("androidx.activity:activity-compose:1.8.2")
